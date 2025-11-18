@@ -1,0 +1,18 @@
+<div class="flex flex-row ">
+  <div class="w-[50%] relative p-10">
+    <i class="fa-solid fa-bars"></i>
+    <div class="flex flex-col justify-center">
+      <img src="logo.png" class="w-15 ">
+      <h1 class="letra text-6xl"><span class="activo">Dream</span>Safe</h1>
+      <h2 class="letra uppercase font-bold tracking-widest">insurance services</h2>
+      <div class=" flex flex-col gap-6">
+        @for (item of lista_menu; track $index) {
+        <a class="capitalize" [routerLink]="item.ruta" routerLinkActive="activo"><span routerLinkActive="isActive"></span> {{item.name}}</a>
+        }
+      </div>
+    </div>
+  </div>
+  <div class="relative bg-[#ECEEEE] w-full">
+    <img class="absolute z-10 top-1/2 -left-10 -translate-y-1/2 w-100 drop-shadow-xl/25" src="imagen1.png">
+  </div>
+</div>

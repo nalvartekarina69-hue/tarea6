@@ -1,1 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
+@use "tailwindcss";
+.activo{
+  color:#F97C62;
+}
+.isActive{
+  content: 'sd';
+}
+.fondo{
+  color:#ED6957
+}
+.letra{
+  color: #2C5351;
+
+}

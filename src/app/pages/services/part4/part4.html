@@ -1,0 +1,21 @@
+<div class="flex flex-row items-center px-10  py-30 my-20">
+  <div class="w-1/3 flex flex-col gap-10 justify-center items-center">
+    <h1 class="uppercase font-bold ">contacts:</h1>
+    <div class="flex flex-col gap-10">
+      @for (item of items; track $index) {
+      <h2 class="capitalize ">> {{item}}</h2>
+      }
+    </div>
+
+  </div>
+  <div class=" flex flex-col gap-10 xl:gap-15">
+     <h1 class="text-4xl capitalize">Find Products and services<br>in your location</h1>
+      <div class="flex">
+        <button class="border-2 border-[#BDC4C4] text-[#BDC4C4] p-4">Individual</button>
+        <button class="border-2 border-[#F97C62] text-[#F97C62] p-4">Company</button>
+      </div>
+      <input placeholder="Suscribe for newleters" class="text-[#BDC4C4]">
+      <input placeholder="I would like to" class="text-[#BDC4C4]">
+      <button class="activo underline font-bold">Visit local website </button>
+  </div>
+</div>

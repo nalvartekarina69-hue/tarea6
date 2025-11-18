@@ -1,0 +1,11 @@
+<div class="flex flex-col gap-30 p-10">
+  <h1 class="text-4xl capitalize text-center">Join the top insurance <br> agencies using dreamsafe</h1>
+  <div class="flex flex-row justify-around">
+@for (item of items; track $index) {
+  <div class="border-2 border-[#ECEEEE] flex flex-col items-center p-5">
+    <img [src]="item.image" class="h-20">
+    <h2 class="text-[#ECEEEE] uppercase">{{item.title}} </h2>
+  </div>
+}</div>
+</div>
+
